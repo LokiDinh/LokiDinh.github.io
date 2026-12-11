@@ -26,7 +26,7 @@ Nghiên cứu nổi bật
 
 Xem chi tiết tại trang [Nghiên cứu](/publications/).
 
-[Ghi chú học tập →](https://dpducanhnotes.wordpress.com/) nơi mình ghi lại những gì đang học.
+[Ghi chú học tập →](/notes/) nơi mình ghi lại những gì đang học.
 
 In English
 ------
