@@ -1,36 +1,27 @@
 ---
 layout: archive
-title: "Publications"
+title: "Nghiên cứu"
 permalink: /publications/
 author_profile: true
 ---
 
-{% if site.author.googlescholar %}
-  <div class="wordwrap">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
-{% endif %}
+<p>Mỗi mục gồm bốn phần: vấn đề, phương pháp, kết quả và đường dẫn. Dữ liệu từ nơi làm việc chỉ được trình bày ở mức khái quát.</p>
 
-{% include base_path %}
+<h2>Số lượng giao dịch thẻ theo nhóm ngành hàng (MCC)</h2>
+<ul>
+  <li><strong>Vấn đề:</strong> [Câu hỏi nghiên cứu: yếu tố nào ảnh hưởng đến số lượng giao dịch thẻ giữa các nhóm ngành hàng?]</li>
+  <li><strong>Phương pháp:</strong> Mô hình dữ liệu bảng (tiểu luận môn Kinh tế lượng).</li>
+  <li><strong>Kết quả:</strong> [Bổ sung kết luận chính, 1–2 câu]</li>
+  <li><strong>Link:</strong> [Link file]</li>
+</ul>
 
-<!-- New style rendering if publication categories are defined -->
-{% if site.publication_category %}
-  {% for category in site.publication_category  %}
-    {% assign title_shown = false %}
-    {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
-        {% continue %}
-      {% endif %}
-      {% unless title_shown %}
-        <h2>{{ category[1].title }}</h2><hr />
-        {% assign title_shown = true %}
-      {% endunless %}
-      {% include archive-single.html %}
-    {% endfor %}
-  {% endfor %}
-{% else %}
-  {% for post in site.publications reversed %}
-    {% include archive-single.html %}
-  {% endfor %}
-{% endif %}
+<h2>Thanh toán không tiền mặt tại cửa hàng tiện lợi ở TP.HCM</h2>
+<ul>
+  <li><strong>Vấn đề:</strong> [Câu hỏi nghiên cứu]</li>
+  <li><strong>Phương pháp:</strong> [Phương pháp] (đề cương môn Phương pháp nghiên cứu).</li>
+  <li><strong>Kết quả:</strong> [Bổ sung kết luận chính]</li>
+  <li><strong>Link:</strong> [Link]</li>
+</ul>
 
-
-
+<h2>Đề án thạc sĩ Thống kê kinh tế</h2>
+<p>Đang chọn đề tài.</p>

@@ -1,6 +1,6 @@
 ---
 layout: archive
-title: "CV"
+title: "Hành trình"
 permalink: /cv/
 author_profile: true
 redirect_from:
@@ -9,56 +9,26 @@ redirect_from:
 
 {% include base_path %}
 
-Education
+Học vấn
 ======
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
-* M.S. in Jekyll, GitHub University, 2014
-* B.S. in GitHub, GitHub University, 2012
+* **Thạc sĩ Thống kê kinh tế**, Đại học Kinh tế TP.HCM (UEH). [Năm bắt đầu] – nay
+* [Bằng cử nhân, trường, năm]
 
-Work experience
+Công việc
 ======
-* Spring 2024: Academic Pages Collaborator
-  * GitHub University
-  * Duties includes: Updates and improvements to template
-  * Supervisor: The Users
+* **Marketing Executive**, Payoo. [Năm] – nay
+  * Triển khai chiến dịch, xây dựng thương hiệu, tài trợ và quản lý dự án.
 
-* Fall 2015: Research Assistant
-  * GitHub University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
+Câu chuyện
+======
+[Đoạn khoảng 200 từ: vì sao từ marketing bạn đi sang thống kê, và bạn muốn đi tiếp về đâu.]
 
-* Summer 2015: Research Assistant
-  * GitHub University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
-  
-Skills
+Kỹ năng và ngôn ngữ
 ======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
+* Phân tích dữ liệu: [Stata / R / Python / Excel…]
+* Ngôn ngữ: Tiếng Việt, Tiếng Anh [trình độ], Tiếng Pháp [trình độ]
 
-Publications
+Liên hệ
 ======
-  <ul>{% for post in site.publications reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Talks
-======
-  <ul>{% for post in site.talks reversed %}
-    {% include archive-single-talk-cv.html  %}
-  {% endfor %}</ul>
-  
-Teaching
-======
-  <ul>{% for post in site.teaching reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Service and leadership
-======
-* Currently signed in to 43 different slack teams
+* Email: [email]
+* LinkedIn: [link]
